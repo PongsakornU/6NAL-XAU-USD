@@ -1,1 +1,1 @@
-{"last_candle": "2026-12-10 07:00:00", "last_signal": {"direction": "LONG", "model": "donchian_break", "candle_time": "2026-12-10 07:00:00", "entry": 3824.86, "sl": 3748.78, "tp": 3977.01, "rr": 2.0, "rsi": 65.0, "atr": 38.04}}
+{"last_candle": "2026-12-15 03:00:00", "last_signal": {"direction": "SHORT", "model": "donchian_break", "candle_time": "2026-12-15 03:00:00", "entry": 3663.79, "sl": 3710.65, "tp": 3570.08, "rr": 2.0, "rsi": 31.6, "atr": 23.43}}
